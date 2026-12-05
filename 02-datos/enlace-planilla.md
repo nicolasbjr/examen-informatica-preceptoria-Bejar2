@@ -2,7 +2,7 @@
 
 - **Enlace a Google Sheets (cualquier persona con el enlace puede ver):**
 - https://docs.google.com/spreadsheets/d/1WE2p2NzWdy9cfVu9468TUBO8CWPBIesothJARQ1UqHI/edit?usp=sharing
-- **Archivo subido:** `02-datos/planilla.xlsx`
+- **Archivo subido:** `planilla.xlsx`
 
 ## Hojas incluidas
 1. Datos
