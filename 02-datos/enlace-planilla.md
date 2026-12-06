@@ -59,4 +59,4 @@ Intervención	5
 Ausencias justificadas	30
 Ausencias injustificadas	45
 Con alerta de puntualidad	4
-Segumiento/Internvención/sin contacto	8
+Seguimiento/Internvención/sin contacto	8
