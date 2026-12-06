@@ -1,6 +1,6 @@
 # Síntesis (NotebookLM)
 
-**Pregunta del caso:** ¿Qué estudiantes necesitan atención, qué acciones corresponden y cómo se lo comunicamos a las familias respetando la privacidad?
+**Pregunta del caso:**
 Con estas fuentes, hacé una síntesis breve (máximo 1 página) que responda: ¿qué marco normativo regula la asistencia y la protección de datos en secundaria? ¿Qué estrategias reducen el ausentismo? ¿Cómo debe comunicarse la escuela con las familias respetando la privacidad? Citá de qué fuente sale cada punto
 
 ## Síntesis
