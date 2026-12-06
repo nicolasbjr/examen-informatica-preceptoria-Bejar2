@@ -4,7 +4,6 @@
 Con estas fuentes, hacé una síntesis breve (máximo 1 página) que responda: ¿qué marco normativo regula la asistencia y la protección de datos en secundaria? ¿Qué estrategias reducen el ausentismo? ¿Cómo debe comunicarse la escuela con las familias respetando la privacidad? Citá de qué fuente sale cada punto
 
 ## Síntesis
-(Pegá acá el resultado de NotebookLM, ordenado y en tus palabras.)
 
 ### **1. Marco normativo de la asistencia y la protección de datos en la escuela secundaria**
 
